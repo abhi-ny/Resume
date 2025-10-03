@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanmukha Abhiram Meda - Network & DevOps Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for resume formatting */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            padding: 10px;
+        }
+
+        .resume-container {
+            max-width: 8.5in; /* Standard US Letter width for printing */
+            min-height: 11in; /* Standard US Letter height */
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            padding: 0.4in 0.6in; /* MAXIMUM PADDING REDUCTION */
+            font-size: 0.8rem; /* Final overall font size reduction */
+        }
+
+        /* Print-specific styles to ensure clean PDF generation */
+        @media print {
+            body {
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                margin: 0;
+                padding: 0.4in 0.6in; /* Consistent print padding */
+                min-height: 100vh;
+            }
+        }
+
+        .section-heading {
+            border-bottom: 2px solid #0f172a;
+            padding-bottom: 2px; /* Further reduced padding */
+            margin-top: 0.8rem; /* Further reduced margin */
+            margin-bottom: 0.4rem; /* Further reduced margin */
+            font-size: 1.05rem; /* Reduced heading size */
+            font-weight: 700;
+            color: #1e293b;
+        }
+
+        .experience-bullet {
+            margin-bottom: 0.25rem; /* MAX spacing reduction between bullets */
+            padding-left: 1rem; /* Reduced left padding */
+            text-indent: -1rem; /* Reduced hanging indent */
+            line-height: 1.25; /* Very tight line height */
+            font-size: 0.75rem; /* Smallest practical font for bullet text */
+        }
+
+        .experience-bullet::before {
+            content: "•";
+            display: inline-block;
+            width: 1rem;
+            color: #3b82f6; /* Blue dot */
+            font-weight: 800;
+        }
+        
+        .contact-info a {
+            color: #1e293b;
+            text-decoration: none;
+        }
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <!-- HEADER / CONTACT INFO -->
+        <header class="text-center mb-3"> <!-- Reduced margin -->
+            <h1 class="text-xl font-extrabold text-gray-800 tracking-wider mb-0.5">SHANMUKHA ABHIRAM MEDA</h1> <!-- Reduced text size -->
+            <div class="contact-info text-xs text-gray-600 space-x-2 flex justify-center flex-wrap">
+                <span>Guntur, IN</span>
+                <span class="font-bold text-gray-400">|</span>
+                <span>+91 9553423027</span>
+                <span class="font-bold text-gray-400">|</span>
+                <a href="mailto:shanmukhaabhiram15@gmail.com">shanmukhaabhiram15@gmail.com</a>
+                <span class="font-bold text-gray-400">|</span>
+                <!-- FIXED: Added target="_blank" to ensure the link opens in a new tab/window -->
+                <a href="https://www.linkedin.com/in/meda-shanmukha-abhiram" target="_blank" class="truncate max-w-xs sm:max-w-full">
+                   www.linkedin.com/in/meda-shanmukha-abhiram
+                </a>
+            </div>
+        </header>
+
+        <!-- 1. SUMMARY -->
+        <h2 class="section-heading">SUMMARY</h2>
+        <p class="leading-snug text-gray-700 text-xs mb-1.5"> <!-- Reduced line height and margin -->
+            <span class="font-semibold text-blue-600">Network and DevOps Engineer</span> with <span class="font-semibold">1.9 years</span> of experience in a US healthcare environment, focusing on infrastructure maintenance, security hardening, and CI/CD automation. Expertise includes end-to-end management of Windows Server environments, IIS Webservers, MSSQL databases, and multi-cloud platforms (Azure & GCP). Proven ability to optimize deployment pipelines and ensure high availability and security compliance for critical systems.
+        </p>
+
+        <!-- 2. PROFESSIONAL EXPERIENCE -->
+        <h2 class="section-heading">PROFESSIONAL EXPERIENCE</h2>
+        
+        <div class="mb-1.5"> <!-- Reduced margin -->
+            <div class="flex justify-between items-start text-xs mb-0.5">
+                <span class="font-bold text-gray-800">KJ Systems (India) Private Limited</span>
+                <span class="text-gray-600">Vijayawada, IN</span>
+            </div>
+            <div class="flex justify-between items-start text-xs italic">
+                <span class="font-semibold text-blue-600">Network and DevOps Engineer</span>
+                <span class="text-gray-600">February 2024 – Present</span>
+            </div>
+            <ul class="list-none mt-1 text-gray-700"> <!-- Reduced top margin -->
+                <li class="experience-bullet">
+                    <span class="font-semibold">Infrastructure & Operations:</span> Managed setup and maintenance of <span class="font-medium">Webservers (IIS)</span> and <span class="font-medium">DB Servers (MSSQL)</span>, ensuring continuous operation; performed <span class="font-medium">Windows Server (2012-2022) updates and patch management</span>.
+                </li>
+                <li class="experience-bullet">
+                    <span class="font-semibold">Network Security & Troubleshooting:</span> Managed network security by configuring Firewall rules (pf sense), DNS bindings, and SSL certificates. Used Wireshark, Telnet, Nslookup, and Tracert for L2/L3 troubleshooting (LAN, WAN, TCP, FTP, SFTP).
+                </li>
+                <li class="experience-bullet">
+                    <span class="font-semibold">Monitoring & Availability:</span> Proactively monitored server/system performance using Zabbix, Splunk, and Kibana; resolved issues to ensure high availability for the EHR system.
+                </li>
+                <li class="experience-bullet">
+                    <span class="font-semibold">DevOps & Cloud Automation:</span> Architected and implemented CI/CD pipelines using Azure DevOps for automated code deployment; managed multi-cloud assets across Microsoft Azure and Google Cloud Platform (GCP).
+                </li>
+                <li class="experience-bullet">
+                    <span class="font-semibold">IT Support:</span> Provided internal IT services, including OS installation, application provisioning, and applying Group Policies for system access and security.
+                </li>
+            </ul>
+        </div>
+        
+        <!-- 3. PROJECTS -->
+        <h2 class="section-heading">PROJECTS</h2>
+        <div class="mb-1.5">
+            <div class="flex justify-between items-start text-xs mb-0.5">
+                <span class="font-bold text-gray-800">EHR Your Way System</span>
+                <span class="text-gray-600">Internal Project</span>
+            </div>
+            <ul class="list-none mt-1 text-gray-700">
+                <li class="experience-bullet">
+                    <span class="font-semibold">Cloud Infrastructure:</span> Managed multi-cloud components (Azure & GCP) including Storage accounts, Queues, Service bus, Datastore, and BigQuery to support the core Electronic Health Record (EHR) system.
+                </li>
+                <li class="experience-bullet">
+                    <span class="font-semibold">Deployment & Automation:</span> Developed custom JSON and PowerShell scripts to automate deployment processes, significantly enhancing the efficiency of code delivery to the application server.
+                </li>
+                <li class="experience-bullet">
+                    <span class="font-semibold">Security & Monitoring:</span> Handled regular Angular JS code hosting on <span class="font-medium">Google Firebase</span> and utilized <span class="font-medium">GCP Cloud Logging</span> for comprehensive monitoring of HTTP request logs and security analysis.
+                </li>
+            </ul>
+        </div>
+
+        <!-- 4. TECHNICAL SKILLS (Updated to Side-by-Side Layout) -->
+        <h2 class="section-heading">TECHNICAL SKILLS</h2>
+        <div class="text-gray-700 space-y-1">
+            
+            <div class="flex flex-wrap items-baseline text-xs">
+                <span class="font-semibold mr-2 text-blue-700 min-w-[100px]">Networking & Protocols:</span> <!-- Further reduced min width -->
+                <span class="flex-1 text-sm">DNS, DHCP, Telnet, Tracert, Ping, Nslookup, Firewall Rules, Switching, Routing, LAN, WAN, TCP, FTP, SFTP, HTTP, HTTPS</span>
+            </div>
+            
+            <div class="flex flex-wrap items-baseline text-xs">
+                <span class="font-semibold mr-2 text-blue-700 min-w-[100px]">DevOps & Cloud:</span>
+                <span class="flex-1 text-sm">Azure DevOps (CI/CD, Pipelines), Firebase Hosting, GCP, Microsoft Azure, Bash, Shell, YAML Scripting, Git</span>
+            </div>
+
+            <div class="flex flex-wrap items-baseline text-xs">
+                <span class="font-semibold mr-2 text-blue-700 min-w-[100px]">Server & OS:</span>
+                <span class="flex-1 text-sm">Windows Server (2012, 2016, 2019, 2022), Linux, IIS Webserver, MSSQL Server, SFTP (Titan SFTP, ServU)</span>
+            </div>
+
+            <div class="flex flex-wrap items-baseline text-xs">
+                <span class="font-semibold mr-2 text-blue-700 min-w-[100px]">Monitoring & Tools:</span>
+                <span class="flex-1 text-sm">Splunk, Zabbix, Kibana, Sys Guage, Wireshark, Log Parser Lizard, PowerShell Scripting</span>
+            </div>
+
+        </div>
+        
+        <!-- 5. EDUCATION -->
+        <h2 class="section-heading">EDUCATION</h2>
+        <div class="flex justify-between items-start text-xs">
+            <div>
+                <span class="font-bold text-gray-800">B.Tech in Computer Science and Engineering with Data Science</span>
+                <span class="text-gray-600 ml-2">| 74%</span>
+            </div>
+            <span class="text-gray-600">Guntur, IN</span>
+        </div>
+        <p class="text-xs text-gray-700 mt-0.5">Chalapathi Institute of Engineering and Technology</p>
+
+    </div>
+
+</body>
+</html>
